@@ -1,5 +1,9 @@
 # SkillKit
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/rfxlamia/skillkit/version.svg)](https://yarkr.com/arks/rfxlamia/skillkit)
+<!-- yarkr:badges:end -->
+
 **The toolkit for creating reusable skills for AI coding agents.**
 
 SkillKit helps you build, validate, and share skills that extend how your AI agent works. Works with Claude Code, GitHub Copilot, OpenCode, and Codex.
@@ -32,6 +36,40 @@ npx @rfxlamia/skillkit
 Interactive CLI — pick your tool(s), choose user or project scope. Done.
 
 ---
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/rfxlamia/skillkit) as the ark [rfxlamia/skillkit](https://yarkr.com/arks/rfxlamia/skillkit), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync rfxlamia/skillkit
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:rfxlamia/skillkit/adversarial-review
+npx yarkr-cli add skill:rfxlamia/skillkit/baby-education
+npx yarkr-cli add skill:rfxlamia/skillkit/been-there-done-that
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add rfxlamia/skillkit
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/rfxlamia/skillkit`.
+<!-- yarkr:install:end -->
 
 ## Core Skills
 
